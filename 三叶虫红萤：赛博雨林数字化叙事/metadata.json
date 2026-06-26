@@ -1,0 +1,6 @@
+{
+  "name": "三叶虫红萤：赛博雨林数字化叙事",
+  "description": "融合三叶虫红萤进化奇观、历史地理分布与气候变暖模拟的赛博雨林跨学科交互科研叙事空间。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
